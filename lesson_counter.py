@@ -9,3 +9,6 @@ if __name__ == "__main__":
     print (f"Number of sentences: {num_sentences}")
     print (f"Number of words: {num_words}")
     
+def summarize_lesson(lesson_text, num_sentences=2):
+    sentences = lesson_text.split('. ')
+    return '. '.join(sentences[:num_sentences])
